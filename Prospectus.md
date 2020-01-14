@@ -1,0 +1,46 @@
+# Team Summary
+**Cody C:** Cody is a Computer Science major in his 5th year at Grand Valley. He has a passion of Android development and has written apps in the past for his internship at Steelcase. His experience is mainly in web and mobile, but he has worked with large data sets in SAP in the past. Since he has such a wide range with his development experience, he will be working the full stack and assisting with all portions of the app.
+
+**Denver D:**
+
+**Jay B:**
+
+**Luke G:**
+
+## Anticipation of Growth Areas
+**Cody C:** I have very little experience with API building so I could learn more about the AWS API Gateway and the lambda functions. I could also learn more about the AWS Database services that are offered such as DynamoDB or DocumentDB. Another opportunity for growth would be the login services, as none of the apps I've created have had an authenticated login before.
+
+**Denver D:**
+
+**Jay B:**
+
+**Luke G:**
+
+# Project Description 
+
+## Background
+As students at GVSU, we've all had experience the range of tutoring centers around campus. Whether it's for Chemistry, Math, Statistics or Computer Science, we've all had an experience where we walk into the tutoring center to find help with homework and end up in a long line of people ahead of you, which could mean waiting 30 minutes to ask a 5 minute question. GVSuccess seeks to eliminate this issue by giving students wait times in realtime, and showing the number of people currently in line so you can decide if you have the time to go to the success centers. Additionally, GVSuccess seeks to cut down on the crowdedness of the study rooms by allowing remote sign in, for the people who just have a quick question and want to pop in and out of the success center.
+
+## Description of Intended Features/Backlog
+* Ability to choose which success center to go to
+* Show the number of people currently in the study room
+* Update the app in real time
+* Allow remote sign in for early check in
+* AWS API Gateway integration with AWS Lambda
+* AWS Database handling
+* Admin login for tutors
+* Tutors can see names of students, class and question
+* Tutors can remove people from list once question is answered
+
+## Anticipated Platform/Tooling
+* AWS Platform will be used for data storage and data access
+* Developed in Kotlin/Java in the backend with xml for the UI
+* This will be an Android application, therefore we will be using Android Studio as our IDE
+* Software architecture is yet to be decided, either MVC or MVVM per Android Native standards
+* Android Jetpack will be used on the app to communicate with AWS
+* Android Jetpack Compose could potentially be used in conjunction with xml for the UI
+
+# Relevant Ethical Principles
+**6.08** Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
+
+**7.04** Review the work of others in an objective, candid, and properly-documented way.
