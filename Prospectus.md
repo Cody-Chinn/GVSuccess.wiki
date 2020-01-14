@@ -5,7 +5,7 @@
 
 **Jay B:**
 
-**Luke G:**
+**Luke G:** Luke is studying CS and Math at GV. He is primarily interested in backend development, and is always open to learning new technologies. Additionally he's done database work at his internship at 3M. He also has a strong interest in machine learning, although that experience is unlikely to be relevant to this project. 
 
 ## Anticipation of Growth Areas
 **Cody C:** I have very little experience with API building so I could learn more about the AWS API Gateway and the lambda functions. I could also learn more about the AWS Database services that are offered such as DynamoDB or DocumentDB. Another opportunity for growth would be the login services, as none of the apps I've created have had an authenticated login before.
@@ -14,7 +14,7 @@
 
 **Jay B:**
 
-**Luke G:**
+**Luke G:** I am excited to become more familiar with AWS, along with getting more mobile experience under my belt. 
 
 # Project Description 
 
