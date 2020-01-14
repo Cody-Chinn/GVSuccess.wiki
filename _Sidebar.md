@@ -1,0 +1,9 @@
+# Home
+* [GVSuccess](www.github.com/Cody-Chinn/GVSuccess/wiki)
+# Journals
+* [Cody's Journal](https://github.com/Cody-Chinn/GVSuccess/wiki/Cody's-Journal)
+* [Denver's Journal](https://github.com/Cody-Chinn/GVSuccess/wiki/Denver's-Journal)
+* [Jay's Journal](https://github.com/Cody-Chinn/GVSuccess/wiki/Jay's-Journal)
+* [Luke's Journal](https://github.com/Cody-Chinn/GVSuccess/wiki/Luke's-Journal)
+# Deliverables 
+* [Prospectus](https://github.com/Cody-Chinn/GVSuccess/wiki/Prospectus)
