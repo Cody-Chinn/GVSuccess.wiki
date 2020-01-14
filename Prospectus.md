@@ -1,7 +1,7 @@
 # Team Summary
 **Cody C:** Cody is a Computer Science major in his 5th year at Grand Valley. He has a passion of Android development and has written apps in the past for his internship at Steelcase. His experience is mainly in web and mobile, but he has worked with large data sets in SAP in the past. Since he has such a wide range with his development experience, he will be working the full stack and assisting with all portions of the app.
 
-**Denver D:**
+**Denver D:** Denver is a Computer Science major with a Math minor. His experiences primarily revolve around user experience and GUI design for various projects. He has not worked on any Android development projects yet, and looks forward to learning what he can about it.
 
 **Jay B:**
 
@@ -10,7 +10,7 @@
 ## Anticipation of Growth Areas
 **Cody C:** I have very little experience with API building so I could learn more about the AWS API Gateway and the lambda functions. I could also learn more about the AWS Database services that are offered such as DynamoDB or DocumentDB. Another opportunity for growth would be the login services, as none of the apps I've created have had an authenticated login before.
 
-**Denver D:**
+**Denver D:** The majority of this project will present opportunities to learn. I have not worked on mobile development or AWS before.
 
 **Jay B:**
 
