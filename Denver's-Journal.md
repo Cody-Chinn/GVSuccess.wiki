@@ -6,7 +6,7 @@
 ### 14 January 2020
   - Attended team meeting and worked on prospectus
   - Task Time: 1hr
-  - Total time: 1hr 30mins
+  - *Total Time:* 1hr 30mins
 
 ### 15 January 2020
   - Work on prospectus report
