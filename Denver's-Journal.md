@@ -9,6 +9,6 @@
   - **Total Time:** 1hr 30mins
 
 ### 15 January 2020
-  - Work on prospectus report
+  - Worked on prospectus report
   - Task Time: 30mins
   - **Total Time:** 2hrs
