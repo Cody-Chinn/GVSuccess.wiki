@@ -1,7 +1,13 @@
-9 January 2020
+**9 January 2020**
  -Joined GitHub repository and created journal wiki
 Task Time: 30mins Total time: 30mins
 
-14 January 2020
+**14 January 2020**
  -Attended team meeting and worked on prospectus
-Task Time: 1hr Total time: 1hr 30mins
+Task Time: 1hr
+Total time: 1hr 30mins
+
+**15 January 2020**
+ -Work on prospectus report
+Task Time: 30mins
+Total Time: 2hrs
