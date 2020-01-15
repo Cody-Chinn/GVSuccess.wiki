@@ -1,4 +1,4 @@
-### 9 January 2020
+## 9 January 2020
   - Joined GitHub repository and created journal wiki
   - Task Time: 30mins
   - **Total time:** 30mins
