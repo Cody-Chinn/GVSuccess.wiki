@@ -41,6 +41,11 @@ As students at GVSU, we've all had experience the range of tutoring centers arou
 * Android Jetpack Compose could potentially be used in conjunction with xml for the UI
 
 # Relevant Ethical Principles
+**3.14** Maintain the integrity of data, being sensitive to outdated or flawed
+occurrences.
+
 **6.08** Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
 
 **7.04** Review the work of others in an objective, candid, and properly-documented way.
+
+**7.05** Give a fair hearing to the opinions, concerns, or complaints of a colleague.
