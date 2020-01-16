@@ -3,7 +3,7 @@
 
 **Denver D:** Denver is a Computer Science major with a Math minor. His experiences primarily revolve around user experience and GUI design for various projects. He has not worked on any Android development projects yet, and looks forward to learning what he can about it.
 
-**Jay B:**
+**Jay B:** Jay is a Computer Science major in his 5th year at Grand Valley. He enjoys mobile and web development. He has some experience with Android development from previous projects, but is excited to expand that knowledge. He has no expeirence with AWS and is looking forward to working with and learning AWS.
 
 **Luke G:** Luke is studying CS and Math at GV. He is primarily interested in backend development, and is always open to learning new technologies. Additionally he's done database work at his internship at 3M. He also has a strong interest in machine learning, although that experience is unlikely to be relevant to this project. 
 
@@ -12,7 +12,7 @@
 
 **Denver D:** The majority of this project will present opportunities to learn. I have not worked on mobile development or AWS before.
 
-**Jay B:**
+**Jay B:** Working on this project will hopefully improve my knowledge of Android development. I have also never worked with AWS so learning it will be a good experience for me.
 
 **Luke G:** I am excited to become more familiar with AWS, along with getting more mobile experience under my belt. 
 
