@@ -53,3 +53,7 @@ occurrences.
 **1.03** Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy, or harm the environment. The ultimate effect of the work should be to the public good.
 
 **3.02** Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+**3.10** Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+**5.11** Not ask a software engineer to do anything inconsistent with this Code.
