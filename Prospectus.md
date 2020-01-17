@@ -19,7 +19,7 @@
 # Project Description 
 
 ## Background
-As students at GVSU, we've all had experience the range of tutoring centers around campus. Whether it's for Chemistry, Math, Statistics or Computer Science, we've all had an experience where we walk into the tutoring center to find help with homework and end up in a long line of people ahead of you, which could mean waiting 30 minutes to ask a 5 minute question. GVSuccess seeks to eliminate this issue by giving students wait times in realtime, and showing the number of people currently in line so you can decide if you have the time to go to the success centers. Additionally, GVSuccess seeks to cut down on the crowdedness of the study rooms by allowing remote sign in, for the people who just have a quick question and want to pop in and out of the success center.
+As students at GVSU, we've all had experience with the range of tutoring centers around campus. Whether it's for Chemistry, Math, Statistics or Computer Science, we've all had an experience where we walk into the tutoring center to find help with homework and end up in a long line of people ahead of you, which could mean waiting 30 minutes to ask a 5 minute question. GVSuccess seeks to eliminate this issue by giving students wait times in realtime, and showing the number of people currently in line so you can decide if you have the time to go to the success centers. Additionally, GVSuccess seeks to cut down on the crowdedness of the study rooms by allowing remote sign in, for the people who just have a quick question and want to pop in and out of the success center.
 
 ## Description of Intended Features/Backlog
 * Ability to choose which success center to go to
