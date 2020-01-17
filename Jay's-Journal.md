@@ -7,4 +7,4 @@ Attended group meeting to go over the project and work on the prospectus report.
 ### 1/16/2020 (.5 hours)
 Worked on the prospectus report.
 
-# Total Hours: 3.5
+# Total Hours: 4
