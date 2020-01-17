@@ -4,5 +4,7 @@ Accepted github collaboration invitation and created my journal.
 Researched flutter and dart to see if it would be feasible to use for our project.
 ### 1/14/2020 (1 hour)
 Attended group meeting to go over the project and work on the prospectus report.
+### 1/16/2020 (.5 hours)
+Worked on the prospectus report.
 
 # Total Hours: 3.5
