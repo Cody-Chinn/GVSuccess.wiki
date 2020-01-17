@@ -49,3 +49,7 @@ occurrences.
 **7.04** Review the work of others in an objective, candid, and properly-documented way.
 
 **7.05** Give a fair hearing to the opinions, concerns, or complaints of a colleague.
+
+**1.03** Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy, or harm the environment. The ultimate effect of the work should be to the public good.
+
+**3.02** Ensure proper and achievable goals and objectives for any project on which they work or propose.
