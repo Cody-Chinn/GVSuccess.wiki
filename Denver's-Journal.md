@@ -12,3 +12,14 @@
   - Worked on prospectus report
   - Daily Time: 30mins
   - **Total Time:** 2hrs
+
+### 21 January 2020
+  - Team Meeting
+  - Discussed Feasibility report
+  - Daily Task: 1hr
+  - **Total Time:** 3hrs
+
+### 22 January 2020
+  - Researched how to use android studio
+  - Daily Task: 3hrs
+  - **Total Time:** 6hrs
