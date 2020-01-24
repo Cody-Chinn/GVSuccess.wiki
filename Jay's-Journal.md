@@ -8,5 +8,7 @@ Attended group meeting to go over the project and work on the prospectus report.
 Worked on the prospectus report.
 ### 1/21/2020 (1 hour)
 Met with the group to work on the feasibility report.
+### 1/23/2020 (4 hours)
+Researched restful api calls and began trying to implement an example call.
 
-# Total Hours: 5
+# Total Hours: 9
