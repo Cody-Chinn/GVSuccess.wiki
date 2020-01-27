@@ -16,10 +16,15 @@
 ### 21 January 2020
   - Team Meeting
   - Discussed Feasibility report
-  - Daily Task: 1hr
+  - Daily Time: 1hr
   - **Total Time:** 3hrs
 
 ### 22 January 2020
   - Researched how to use android studio
-  - Daily Task: 3hrs
+  - Daily Time: 3hrs
   - **Total Time:** 6hrs
+
+### 25 January 2020
+  - Group meeting to work on Feasibility
+  - Daily Time: 1hr 30mins
+  - **Total Time:** 7hrs 30mins
