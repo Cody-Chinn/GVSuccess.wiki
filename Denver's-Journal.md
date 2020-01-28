@@ -28,3 +28,8 @@
   - Group meeting to work on Feasibility
   - Daily Time: 1hr 30mins
   - **Total Time:** 7hrs 30mins
+
+### 27 January 2020
+  - Group meeting to finish feasibility presentation
+  - Daily Time: 1hr
+  - **Total Time:** 8hrs 30mins
