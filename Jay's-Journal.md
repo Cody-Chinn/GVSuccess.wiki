@@ -12,5 +12,7 @@ Met with the group to work on the feasibility report.
 Researched restful api calls and began trying to implement an example call.
 ### 1/25/2020 (3 hours)
 Met with group to work on the feasibility report and worked on powerpoint.
+## 1/27/2020 (1 hour)
+Met with group to finish the feasibility presentation.
 
-# Total Hours: 12
+# Total Hours: 13
