@@ -12,4 +12,7 @@ Set up AWS web server and attempted to initiate a connection. More research need
 ### 1/27/2020 (3 hours)
 Created DB schema for feasibility presentation, worked on PowerPoint.
 
-### TOTAL: 6.7 hours
+### 1/29/2020 (1 hour)
+Created slides for the Feasibility Report.
+
+### TOTAL: 7.7 hours
