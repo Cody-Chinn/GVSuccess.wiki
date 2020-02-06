@@ -16,5 +16,7 @@ Met with group to work on the feasibility report and worked on powerpoint.
 Met with group to finish the feasibility presentation.
 ## 1/29/2020 (1.5 hours)
 Worked on feasibility report and completed peer evals.
+## 2/6/2020 (1 hour)
+Researched retrofit and met with group over voice chat.
 
-# Total Hours: 14.5
+# Total Hours: 15.5
