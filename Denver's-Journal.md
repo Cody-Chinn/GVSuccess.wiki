@@ -33,3 +33,13 @@
   - Group meeting to finish feasibility presentation
   - Daily Time: 1hr
   - **Total Time:** 8hrs 30mins
+
+### 6 February 2020
+  - Group meeting to discuss sprint 1
+  - Daily Time: 1hr
+  - **Total Time:** 9hrs 30mins
+
+### 8 February 2020
+  - Worked on Home Screen
+  - Daily Time: 2 hrs 30 mins
+  - **Total Time:** 11hrs
