@@ -18,5 +18,7 @@ Met with group to finish the feasibility presentation.
 Worked on feasibility report and completed peer evals.
 ## 2/6/2020 (1 hour)
 Researched retrofit and met with group over voice chat.
+## 2/8/2020 (2 hours)
+Worked on retrieving data in the app from the gateway using retrofit.
 
 # Total Hours: 15.5
