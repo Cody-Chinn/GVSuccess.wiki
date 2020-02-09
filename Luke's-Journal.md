@@ -15,4 +15,9 @@ Created DB schema for feasibility presentation, worked on PowerPoint.
 ### 1/29/2020 (1 hour)
 Created slides for the Feasibility Report.
 
-### TOTAL: 7.7 hours
+### 2/07/2020 (1 hour)
+Started developing classes corresponding with the database entities.
+
+### 2/09/2020 (2.5 hours)
+Finishing database classes on DatabaseClasses branch. 
+### TOTAL: 11.2 hours
