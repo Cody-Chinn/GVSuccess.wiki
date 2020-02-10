@@ -20,4 +20,7 @@ Started developing classes corresponding with the database entities.
 
 ### 2/09/2020 (2.5 hours)
 Finishing database classes on DatabaseClasses branch. 
-### TOTAL: 11.2 hours
+
+### 2/10/2020 (1.5 hours)
+Worked on the Sprint 1 report, group meeting.
+### TOTAL: 12.7 hours
