@@ -49,3 +49,9 @@
   - Worked to resolve bug concerning URL registration
   - Daily Time: 4hrs
   - **Total Time:** 15hrs
+
+### 10 February 2020
+  - Debugged URL registration
+  - Reset UI for sprint 1
+  - Daily Time: 5hrs (5:18)
+  - **Total Time:**
