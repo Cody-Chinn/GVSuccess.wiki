@@ -41,5 +41,11 @@
 
 ### 8 February 2020
   - Worked on Home Screen
-  - Daily Time: 2 hrs 30 mins
+  - Daily Time: 2hrs 30mins
   - **Total Time:** 11hrs
+
+### 9 February 2020
+  - Worked on Sprint 1
+  - Worked to resolve bug concerning URL registration
+  - Daily Time: 4hrs
+  - **Total Time:** 15hrs
