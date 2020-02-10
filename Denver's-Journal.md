@@ -53,5 +53,5 @@
 ### 10 February 2020
   - Debugged URL registration
   - Reset UI for sprint 1
-  - Daily Time: 5hrs (5:18)
-  - **Total Time:**
+  - Daily Time: 7hrs
+  - **Total Time:** 22hrs
