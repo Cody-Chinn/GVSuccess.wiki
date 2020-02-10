@@ -13,4 +13,10 @@ Trying to connect Android app to AWS Amplify. Having issues with config files, t
 ### 1/27/20 (2 hours)
 Created wireframes and Zenhub backlog.
 
-### Total 12.5 hours
+### 2/8/20 (3 hours)
+Set up the AWS API Gateway, Lambda Function, and DynamoDB
+
+### 2/9/20 (5 hours)
+Tried to get the AWS API Gateway, Lambda Function, and DynamoDB all connected, unsuccessfully. Starting researching alternative methods of storage and landed on Google 
+
+### Total 20.5 hours
