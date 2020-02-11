@@ -55,3 +55,8 @@
   - Reset UI for sprint 1
   - Daily Time: 7hrs
   - **Total Time:** 22hrs
+
+### 11 February 2020
+  - Added additional screens to UI
+  - Daily Time: 2hrs
+  - **Total Time:** 24hrs
