@@ -22,5 +22,7 @@ Researched retrofit and met with group over voice chat.
 Worked on retrieving data in the app from the gateway using retrofit.
 ## 2/10/2020 (2 hours)
 Met with group to work on sprint 1 report.
+## 2/12/2020 (1 hour)
+Researched firebase.
 
-# Total Hours: 17.5
+# Total Hours: 18.5
