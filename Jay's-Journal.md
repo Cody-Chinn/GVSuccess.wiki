@@ -24,5 +24,7 @@ Worked on retrieving data in the app from the gateway using retrofit.
 Met with group to work on sprint 1 report.
 ## 2/12/2020 (1 hour)
 Researched firebase.
+# 2/18/2020 (5 hours)
+Implemented a CardView to display available success centers.
 
-# Total Hours: 18.5
+# Total Hours: 23.5
