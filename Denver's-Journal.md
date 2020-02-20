@@ -60,3 +60,9 @@
   - Added additional screens to UI
   - Daily Time: 2hrs
   - **Total Time:** 24hrs
+
+### 18 February 2020
+  - Researched login screen implementation
+  - Worked on scheduling activity
+  - Daily Time: 2hrs
+  - **Total Time:** 26hrs
