@@ -66,3 +66,8 @@
   - Worked on scheduling activity
   - Daily Time: 2hrs
   - **Total Time:** 26hrs
+
+### 20 February 2020
+  - Completed scheduling activity
+  - Daily Time: 2hrs
+  - **Total Time:** 28hrs
