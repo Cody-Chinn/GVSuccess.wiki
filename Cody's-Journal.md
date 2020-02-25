@@ -19,4 +19,10 @@ Set up the AWS API Gateway, Lambda Function, and DynamoDB
 ### 2/9/20 (5 hours)
 Tried to get the AWS API Gateway, Lambda Function, and DynamoDB all connected, unsuccessfully. Starting researching alternative methods of storage and landed on Google 
 
-### Total 20.5 hours
+### 2/13/20 (3 hours)
+Tried to get the AWS API Gateway, Lambda Function, and DynamoDB all connected, unsuccessfully. Starting researching alternative methods of storage and landed on Google 
+
+### 2/18/20 (3 hours)
+Tried to get the AWS API Gateway, Lambda Function, and DynamoDB all connected, unsuccessfully. Starting researching alternative methods of storage and landed on Google 
+
+### Total 26.5 hours
