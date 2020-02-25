@@ -12,19 +12,21 @@ Met with the group to work on the feasibility report.
 Researched restful api calls and began trying to implement an example call.
 ### 1/25/2020 (3 hours)
 Met with group to work on the feasibility report and worked on powerpoint.
-## 1/27/2020 (1 hour)
+### 1/27/2020 (1 hour)
 Met with group to finish the feasibility presentation.
-## 1/29/2020 (1.5 hours)
+### 1/29/2020 (1.5 hours)
 Worked on feasibility report and completed peer evals.
-## 2/6/2020 (1 hour)
+### 2/6/2020 (1 hour)
 Researched retrofit and met with group over voice chat.
-## 2/8/2020 (2 hours)
+### 2/8/2020 (2 hours)
 Worked on retrieving data in the app from the gateway using retrofit.
-## 2/10/2020 (2 hours)
+### 2/10/2020 (2 hours)
 Met with group to work on sprint 1 report.
-## 2/12/2020 (1 hour)
+### 2/12/2020 (1 hour)
 Researched firebase.
-# 2/18/2020 (5 hours)
+### 2/18/2020 (5 hours)
 Implemented a CardView to display available success centers.
+### 2/24/2020 (1.5 hours)
+Met with group to work on sprint 2 presentation.
 
-# Total Hours: 23.5
+# Total Hours: 25
