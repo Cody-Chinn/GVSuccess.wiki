@@ -23,4 +23,12 @@ Finishing database classes on DatabaseClasses branch.
 
 ### 2/10/2020 (1.5 hours)
 Worked on the Sprint 1 report, group meeting.
-### TOTAL: 12.7 hours
+
+
+### 2/23/2020 (2 hours)
+Familiarized myself with FireStore, attempted to solve the asynchronous cardView issue. More work needed on that.
+
+### 2/24/2020 (4 hours)
+Finished DataAccess class, currently responsible for adding and deleting records in the Firestore DB. Still need to solve the aforementioned issue in order to implement querying in this class.
+
+### TOTAL: 18.7 hours
