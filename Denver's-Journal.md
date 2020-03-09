@@ -71,3 +71,9 @@
   - Completed scheduling activity
   - Daily Time: 2hrs
   - **Total Time:** 28hrs
+
+### 9 March 2020
+  - Updated scheduling activity
+  - Rewrote code to remove centers' individual pages
+  - Daily Time: 3hrs
+  - **Total Time:** 31hrs
