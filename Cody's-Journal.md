@@ -25,4 +25,7 @@ Tried to get the AWS API Gateway, Lambda Function, and DynamoDB all connected, u
 ### 2/18/20 (3 hours)
 Tried to get the AWS API Gateway, Lambda Function, and DynamoDB all connected, unsuccessfully. Starting researching alternative methods of storage and landed on Google 
 
-### Total 26.5 hours
+### 3/9/20 (5 hours)
+Caught myself up from the break, implemented the new user login and updated documentation.
+
+### Total 31.5 hours
