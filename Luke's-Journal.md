@@ -31,4 +31,10 @@ Familiarized myself with FireStore, attempted to solve the asynchronous cardView
 ### 2/24/2020 (4 hours)
 Finished DataAccess class, currently responsible for adding and deleting records in the Firestore DB. Still need to solve the aforementioned issue in order to implement querying in this class.
 
-### TOTAL: 18.7 hours
+### 3/8/2020 (2 hours)
+Researched the async issue.
+
+### 3/9/2020 (10 hours)
+Fixed async, created scheduler class, added (partial) functionality to the submit button on the scheduling page so that it schedules new sessions with the specified parameters, needs some more work but its about 80% done. I added a new spinner dropdown to select tutors in the relevant success center. It also monitors for scheduling conflicts, although currently the user is not alerted when no session is scheduled due to conflict. I also made some changes to Tutor and Student classes, removing the now unnecessary password fields. I also removed tutorID, as the email address is unique. I intend to also remove studentID for the same purpose. Finally, I rewrote all of the old database calls using the new solutions provided in the DataAccess class.
+
+### TOTAL: 30.7 hours
