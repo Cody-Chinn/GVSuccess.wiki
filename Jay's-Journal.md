@@ -28,5 +28,7 @@ Researched firebase.
 Implemented a CardView to display available success centers.
 ### 2/24/2020 (1.5 hours)
 Met with group to work on sprint 2 presentation.
+### 3/9/2020 (3 hours)
+Worked on modularizing the success center pages. Contributed to a voice chat with the group to complete the sprint report and merge code.
 
 # Total Hours: 25
