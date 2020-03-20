@@ -30,5 +30,7 @@ Implemented a CardView to display available success centers.
 Met with group to work on sprint 2 presentation.
 ### 3/9/2020 (3 hours)
 Worked on modularizing the success center pages. Contributed to a voice chat with the group to complete the sprint report and merge code.
+### 3/19/2020 (5 hours)
+Attempted to fix a login issue. Added a date picker to the scheduling page.
 
-# Total Hours: 28
+# Total Hours: 33
