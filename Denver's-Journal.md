@@ -77,3 +77,10 @@
   - Rewrote code to remove centers' individual pages
   - Daily Time: 3hrs
   - **Total Time:** 31hrs
+
+### 21 March 2020
+  - Updated ZenHub backlog
+  - Removed individual center's pages
+  - Created page for admins to sign in as student or tutor
+  - Daily Time: 3hrs 30mins
+  - **Total Time:** 34hrs 30mins
