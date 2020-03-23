@@ -38,7 +38,7 @@ Researched the async issue.
 Fixed async, created scheduler class, added (partial) functionality to the submit button on the scheduling page so that it schedules new sessions with the specified parameters, needs some more work but its about 80% done. I added a new spinner dropdown to select tutors in the relevant success center. It also monitors for scheduling conflicts, although currently the user is not alerted when no session is scheduled due to conflict. I also made some changes to Tutor and Student classes, removing the now unnecessary password fields. I also removed tutorID, as the email address is unique. I intend to also remove studentID for the same purpose. Finally, I rewrote all of the old database calls using the new solutions provided in the DataAccess class.
 
 ### 3/10/2020 (4 hours)
-Removed StudentID field, (email is now used as the unique identifier),fixed login issues on my end. I also added functionality to grab the logged in user's email address upon scheduling sessions and store it in the DB.
+Removed StudentID field, (email is now used as the unique identifier),fixed login issues on my end. I also added functionality to grab the logged in user's email address upon scheduling sessions and store it in the DB, as well as the selected time.
 
 ### 3/21/2020 (2 hours)
 Brainstormed and familiarized myself with good android studio GUI practices.
