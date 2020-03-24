@@ -32,5 +32,7 @@ Met with group to work on sprint 2 presentation.
 Worked on modularizing the success center pages. Contributed to a voice chat with the group to complete the sprint report and merge code.
 ### 3/19/2020 (5 hours)
 Attempted to fix a login issue. Added a date picker to the scheduling page.
+### 3/24/2020 (1.5 hours)
+Helped with the sprint 4 report.
 
-# Total Hours: 33
+# Total Hours: 34.5
