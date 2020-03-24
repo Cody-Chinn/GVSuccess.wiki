@@ -28,4 +28,16 @@ Tried to get the AWS API Gateway, Lambda Function, and DynamoDB all connected, u
 ### 3/9/20 (5 hours)
 Caught myself up from the break, implemented the new user login and updated documentation.
 
-### Total 31.5 hours
+### 3/12/20 (1 hours)
+Did a little research on the best way to set up the lines in firebase
+
+### 3/16/20 (2 hours)
+Set up the student lines under each success center doc as a collection of students.
+
+### 3/22/20 (5 hours)
+Implemented the check in now functionality which sends the user data to the collection of students in line under the success center. Adjusted the xml for the scheduling screen.
+
+### 3/23/20 (3 hours)
+Ran the merge on the project for Jay's, Lukes and my code. Ran into a lot of issues with merge conflicts that took me a while to fix. Wrote my part of the report.
+
+### Total 42.5 hours
