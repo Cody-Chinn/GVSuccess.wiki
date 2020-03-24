@@ -84,3 +84,10 @@
   - Created page for admins to sign in as student or tutor
   - Daily Time: 3hrs 30mins
   - **Total Time:** 34hrs 30mins
+
+### 23 March 2020
+  - Attempted to link sign in page to admin pages
+  - Worked on sprint report
+  - Filled out team evaluations
+  - Daily Time: 2hrs
+  - **Total Time:** 36hrs 30mins
