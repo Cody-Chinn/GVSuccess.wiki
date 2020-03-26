@@ -91,3 +91,8 @@
   - Filled out team evaluations
   - Daily Time: 2hrs
   - **Total Time:** 36hrs 30mins
+
+### 25 March 2020
+  - Created Screens for Admin sign-in and center options
+  - Daily Time: 2hrs 30mins
+  - **Total Time:** 39hrs
