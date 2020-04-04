@@ -96,3 +96,15 @@
   - Created Screens for Admin sign-in and center options
   - Daily Time: 2hrs 30mins
   - **Total Time:** 39hrs
+
+### 2 April 2020
+  - Researched using database
+  - Cleaned up some of the code
+  - Daily Time: 1hr
+  - **Total Time:** 40hrs
+
+### 3 April 2020
+  - Researched using database
+  - Cleaned up some of the code
+  - Daily Time: 1hr
+  - **Total Time:** 41hrs
