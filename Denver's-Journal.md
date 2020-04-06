@@ -108,3 +108,20 @@
   - Cleaned up some of the code
   - Daily Time: 1hr
   - **Total Time:** 41hrs
+
+### 4 April 2020
+  - Worked on linking admin screens to login activity
+  - Daily Time: 4hrs
+  - **Total Time:** 45hrs
+
+### 5 April 2020
+  - Debugged sign in error
+  - Daily Time: 3hrs
+  - **Total Time:** 48hrs
+
+### 6 April 2020
+  - Linked admin screens to login activity
+  - Cleaned up admin screens
+  - Worked on sprint 5 presentation
+  - Daily Time: 4hrs
+  - **Total Time:** 52hrs
