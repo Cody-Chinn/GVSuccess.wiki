@@ -43,4 +43,7 @@ Removed StudentID field, (email is now used as the unique identifier),fixed logi
 ### 3/21/2020 (2 hours)
 Brainstormed and familiarized myself with good android studio GUI practices.
 
-### TOTAL: 38.7 hours
+### 4/01/2020 (3 hours)
+Researched the login issue we all appear to be having.
+
+### TOTAL: 41.7 hours
