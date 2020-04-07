@@ -46,4 +46,7 @@ Brainstormed and familiarized myself with good android studio GUI practices.
 ### 4/01/2020 (3 hours)
 Researched the login issue we all appear to be having.
 
-### TOTAL: 41.7 hours
+### 4/05/2020 (4 hours)
+Built a sample application to experiment with the notification system. Although I was able to get notifications working, I am running into troubles translating that into our application's design. More work here is required, this will have to be pushed back until next sprint.
+
+### TOTAL: 45.7 hours
