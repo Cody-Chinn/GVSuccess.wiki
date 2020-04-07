@@ -34,5 +34,9 @@ Worked on modularizing the success center pages. Contributed to a voice chat wit
 Attempted to fix a login issue. Added a date picker to the scheduling page.
 ### 3/24/2020 (1.5 hours)
 Helped with the sprint 4 report.
+### 3/3/2020 (1 hour)
+Researched SHA1 identification for login error.
+### 4/7/2020 (7 hours)
+Fixed SHA1 error, combined all scheduled sessions into one collection, began working on wait time, and worked on sprint 5 presentation.
 
-# Total Hours: 34.5
+# Total Hours: 32.5
