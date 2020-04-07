@@ -123,5 +123,10 @@
   - Linked admin screens to login activity
   - Cleaned up admin screens
   - Worked on sprint 5 presentation
-  - Daily Time: 4hrs
-  - **Total Time:** 52hrs
+  - Daily Time: 7hrs
+  - **Total Time:** 55hrs
+
+### 7 April 2020
+  - Added code that updated tutor's available flag when logging in
+  - Daily Time: 1hr
+  - **Total Time:** 56hrs
