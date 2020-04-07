@@ -40,4 +40,13 @@ Implemented the check in now functionality which sends the user data to the coll
 ### 3/23/20 (3 hours)
 Ran the merge on the project for Jay's, Lukes and my code. Ran into a lot of issues with merge conflicts that took me a while to fix. Wrote my part of the report.
 
-### Total 42.5 hours
+### 4/4/20 (2 hours)
+Looked into error checking for the form submission of the future scheduled appointments. Landed on altering the database and the inserts to have a timestamp instead of the string.
+
+### 4/5/20 (3 hours)
+Cleaned up documents in collections to change strings to timestamps. Removed older documents that didn't contain the correct keys.
+
+### 4/6/20 (5 hours)
+Made changes in my sprint 5 branch to classes that excluded using strings for dates. Lots of crashing, not stable enough to put into master so I opted not to merge. Worked on my part of the presentation, did some additional admin work to pull in the teams branches and get it running on the emulator.
+
+### Total 52.5 hours
