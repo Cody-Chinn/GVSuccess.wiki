@@ -128,5 +128,15 @@
 
 ### 7 April 2020
   - Added code that updated tutor's available flag when logging in
-  - Daily Time: 1hr
-  - **Total Time:** 56hrs
+  - Daily Time: 6hr
+  - **Total Time:** 61hrs
+
+### 8 April 2020
+  - Worked on updating counts when tutors check in and out
+  - Daily Time: 2 hrs
+  - **Total Time:** 63hrs
+
+### 9 April 2020
+  - Finished updating counts when tutors check in and out
+  - Daily Time: 2hrs
+  - **Total Time:** 65hrs
