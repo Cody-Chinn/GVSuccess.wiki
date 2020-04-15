@@ -140,3 +140,9 @@
   - Finished updating counts when tutors check in and out
   - Daily Time: 2hrs
   - **Total Time:** 65hrs
+
+### 14 April 2020
+  - Added code to allow tutors to remove scheduled student sessions
+  - Worked on team's presentation poster
+  - Daily Time: 7hrs
+  - **Total Time:** 72hrs
