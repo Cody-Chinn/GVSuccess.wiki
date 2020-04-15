@@ -4,3 +4,4 @@
 ## Video
 [link](https://drive.google.com/file/d/1r3uUb_GLETgwu52LTn3iG0IpH92guC0W/view?usp=sharing)
 # Poster
+[link](https://drive.google.com/file/d/1Xs3YBnyj6aDgseuXLiwRZMvGI2Y2Xr8w/view?usp=sharing)
