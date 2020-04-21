@@ -4,3 +4,5 @@
 * [Sprint 4 Report](https://docs.google.com/document/d/1NcVPPb0_eWCQpk_MM5I5juO4Q-QyvBvZEY4GBootUr8/edit?usp=sharing)
 * [Sprint 5 Presentation](https://docs.google.com/presentation/d/1FxIPZLmGAVuN3_lC6G4RryrsE3D-YnxT3ZIasyeBGZM/edit?usp=sharing)
 * [Sprint 6 Report](https://docs.google.com/document/d/13q2lCaFwGcEh4vvuo0sCzRyXoMWeuKJPep3b_lzPJTI/edit)
+* [Student Side Demo](https://drive.google.com/file/d/1Zr52a9B2mZR2qqTxqwj3OzYdEMRvkEN8/view?usp=sharing)
+* [Tutor Side Demo](https://drive.google.com/file/d/1SFDd2zAuAj1eIV49J43IEhyUXU4b16MU/view?usp=sharing)
