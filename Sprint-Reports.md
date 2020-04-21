@@ -3,3 +3,4 @@
 * [Sprint 3 Report](https://docs.google.com/document/d/12xVt_D8D510AjM9KKPR_FFTcZOe9qGSsRZTA1Ffp0fc/edit)
 * [Sprint 4 Report](https://docs.google.com/document/d/1NcVPPb0_eWCQpk_MM5I5juO4Q-QyvBvZEY4GBootUr8/edit?usp=sharing)
 * [Sprint 5 Presentation](https://docs.google.com/presentation/d/1FxIPZLmGAVuN3_lC6G4RryrsE3D-YnxT3ZIasyeBGZM/edit?usp=sharing)
+* [Sprint 6 Report](https://docs.google.com/document/d/13q2lCaFwGcEh4vvuo0sCzRyXoMWeuKJPep3b_lzPJTI/edit)
