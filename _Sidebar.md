@@ -11,4 +11,6 @@
 * [Sprint Reports/Presentations](https://github.com/Cody-Chinn/GVSuccess/wiki/Sprint-Reports)
 * [Final Presentations](https://github.com/Cody-Chinn/GVSuccess/wiki/Final-Presentation)
 * [Google Meet](meet.google.com/sqn-ioqg-fqt)
-* Video Demo 
+* [Final Report](https://docs.google.com/document/d/13q2lCaFwGcEh4vvuo0sCzRyXoMWeuKJPep3b_lzPJTI/edit)
+* [Student Side Demo](https://drive.google.com/file/d/1Zr52a9B2mZR2qqTxqwj3OzYdEMRvkEN8/view?usp=sharing)
+* [Tutor Side Demo](https://drive.google.com/file/d/1SFDd2zAuAj1eIV49J43IEhyUXU4b16MU/view?usp=sharing)
