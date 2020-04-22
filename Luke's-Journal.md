@@ -49,4 +49,13 @@ Researched the login issue we all appear to be having.
 ### 4/05/2020 (4 hours)
 Built a sample application to experiment with the notification system. Although I was able to get notifications working, I am running into troubles translating that into our application's design. More work here is required, this will have to be pushed back until next sprint.
 
-### TOTAL: 45.7 hours
+### 4/07/2020 (5 hours)
+More work on the notifications, I am still stumped as to how we are supposed to trigger them. I first thought the solution was something along the lines of FireBase's onDataChange(). However, since the session is already stored the data doesn't change when the date is upcoming. I have tried spawning a separate thread that runs in the background, checking for upcoming appointments, but this seems wasteful. In the end, I decided this feature was too much hassle for what is was worth.
+
+### 4/14/2020 (2 hours)
+Worked on poster and had meetings to wrap up the project. Also set up the google meet.
+
+###4/21/2020 (1 hour)
+Final group meeting, worked together on the report.
+
+### TOTAL: 53.7 hours
