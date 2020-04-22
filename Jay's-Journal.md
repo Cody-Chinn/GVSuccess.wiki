@@ -42,5 +42,7 @@ Fixed SHA1 error, combined all scheduled sessions into one collection, began wor
 Got the wait time working and success center hours.
 ### 4/14/2020 (4 hours)
 Worked on the poster for the final presentation.
+### 4/21/2020 (2 hours)
+Worked on the final report.
 
-# Total Hours: 41.5
+# Total Hours: 43.5
