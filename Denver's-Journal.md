@@ -146,3 +146,18 @@
   - Worked on team's presentation poster
   - Daily Time: 7hrs
   - **Total Time:** 72hrs
+
+### 18 April 2020
+  - Finalized code for the project
+  - Daily Time: 1hr
+  - **Total Time:** 73hrs
+
+### 21 April 2020
+  - Worked on final report
+  - Daily Time: 2hrs
+  - **Total Time:** 75hrs
+
+### 22 April 2020
+  - Presented final project
+  - Daily Time: 1hr
+  - **Total Time:** 76hrs
