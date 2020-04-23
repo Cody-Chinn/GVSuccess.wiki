@@ -49,4 +49,25 @@ Cleaned up documents in collections to change strings to timestamps. Removed old
 ### 4/6/20 (5 hours)
 Made changes in my sprint 5 branch to classes that excluded using strings for dates. Lots of crashing, not stable enough to put into master so I opted not to merge. Worked on my part of the presentation, did some additional admin work to pull in the teams branches and get it running on the emulator.
 
-### Total 52.5 hours
+### 4/6/20 (5 hours)
+Made changes in my sprint 5 branch to classes that excluded using strings for dates. Lots of crashing, not stable enough to put into master so I opted not to merge. Worked on my part of the presentation, did some additional admin work to pull in the teams branches and get it running on the emulator.
+
+### 4/6/20 (5 hours)
+Made changes in my sprint 5 branch to classes that excluded using strings for dates. Lots of crashing, not stable enough to put into master so I opted not to merge. Worked on my part of the presentation, did some additional admin work to pull in the teams branches and get it running on the emulator.
+
+### 4/8/20 (3 hours)
+added a confirmation screen for students after they had checked in or submitted a future date
+
+### 4/9/20 (1 hours)
+Did research on ways to implement the notifications
+
+### 4/14/20 (3 hours)
+Helped with the poster and making videos for the final presentation.
+
+### 4/15/20 (2 hours)
+Wrapped up my commits and finished helping with the final presentation documents.
+
+### 4/21/20 (4 hours)
+Helped with the writing of the final report.
+
+### Total 65.5 hours
